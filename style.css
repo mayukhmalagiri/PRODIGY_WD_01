@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+body {
+  background-color: #f9f9f9; /* light grey background */
+  color: #333;              /* dark grey text */
+  line-height: 1.6;         /* spacing between lines */
+}
+header {
+  background: #333;   /* dark grey background */
+  color: #fff;        /* white text */
+  padding: 15px 20px; /* spacing inside */
+  position: fixed;    /* sticks to top */
+  top: 0;
+  left: 0;
+  width: 100%;        /* full width */
+}
+
+header .logo {
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #fff;  /* white */
+  margin-right: 30px;
+}
+
+.nav-links {
+  list-style: none;          /* removes bullets */
+  display: inline-flex;      /* places items side by side */
+  gap: 15px;                 /* spacing between links */
+}
+
+.nav-links a {
+  color: #fff;               /* white links */
+  text-decoration: none;     /* removes underline */
+  transition: color 0.3s ease; /* smooth hover effect */
+}
+
+.nav-links a:hover {
+  color: #ff9800; /* orange when mouse hovers */
+}
+section {
+  padding: 80px 20px;  /* top-bottom and side padding */
+  min-height: 100vh;   /* full screen height */
+}
+
+#home {
+  background: #f4f4f4;
+  text-align: center;
+}
+
+#about {
+  background: #fff;
+}
+
+#services {
+  background: #e9f7ff; /* light blue */
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #333;
+  color: #fff;
+}
+body {
+  background-color: lightblue;
+  color: darkblue;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  color: darkred;
+}
+
+p {
+  font-size: 20px;
+}
+
